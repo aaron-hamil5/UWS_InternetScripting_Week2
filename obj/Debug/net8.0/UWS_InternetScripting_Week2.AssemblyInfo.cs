@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UWS_InternetScripting_Week2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea2f26ab093c7d422ec6b4ab142263c5c5afc8f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("UWS_InternetScripting_Week2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UWS_InternetScripting_Week2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

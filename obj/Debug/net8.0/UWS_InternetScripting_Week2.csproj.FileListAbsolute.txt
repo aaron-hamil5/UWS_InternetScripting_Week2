@@ -1,0 +1,15 @@
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/bin/Debug/net8.0/UWS_InternetScripting_Week2
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/bin/Debug/net8.0/UWS_InternetScripting_Week2.deps.json
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/bin/Debug/net8.0/UWS_InternetScripting_Week2.runtimeconfig.json
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/bin/Debug/net8.0/UWS_InternetScripting_Week2.dll
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/bin/Debug/net8.0/UWS_InternetScripting_Week2.pdb
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.AssemblyInfoInputs.cache
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.AssemblyInfo.cs
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.csproj.CoreCompileInputs.cache
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.sourcelink.json
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.dll
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/refint/UWS_InternetScripting_Week2.dll
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.pdb
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/UWS_InternetScripting_Week2.genruntimeconfig.cache
+/Users/aaronhamilton/Week02/UWS_InternetScripting_Week2/obj/Debug/net8.0/ref/UWS_InternetScripting_Week2.dll

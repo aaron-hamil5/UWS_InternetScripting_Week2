@@ -1,7 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("--WEEK _ EXERCISES--");  //TODO: Add week date
+Console.WriteLine("--WEEK 2 EXERCISES--");
 Console.WriteLine("Please seelct from the following options to view the exercise outcome:");
-Console.WriteLine("1: NAME_HERE");  //TODO: Add Exercise name here
+Console.WriteLine("1: Temperature Conversion");  //TODO: Add Exercise name here
 Console.WriteLine("2: NAME_HERE");  //TODO: Add Exercise name here
 Console.WriteLine("3: NAME_HERE");  //TODO: Add Exercise name here
 Console.WriteLine("4: Quit");
@@ -26,7 +26,13 @@ if (choice == "1")
 
 static void Exercise1()
 {
+    Console.WriteLine("Create a console application that let's the end user enter a temperature in degrees Centigrade. Display the corresponding in degrees Fahrenheit.");
+    Console.WriteLine("");
     //TODO: Add Exercise here
+    Console.Write("Enter a temperature in Centigrade: ");
+    Double tempC = Double.Parse(Console.ReadLine());
+    Double tempF = 1.8 * tempC + 32;
+    Console.WriteLine($"Fahrenheit: {tempF}");
     AnyKeyQuit();
 }
 
