@@ -6,8 +6,8 @@ Console.WriteLine("--WEEK 2 EXERCISES--");
 Console.WriteLine("Please seelct from the following options to view the exercise outcome:");
 Console.WriteLine("1: Temperature Conversion");
 Console.WriteLine("2: Draw Rectangle");
-Console.WriteLine("3: NAME_HERE");  //TODO: Add Exercise name here
-Console.WriteLine("4: NAME_HERE");  //TODO: Add Exercise name here
+Console.WriteLine("3: Countdown");  
+Console.WriteLine("4: Sum");
 Console.WriteLine("5: Quit");
 Console.WriteLine("Created by: Aaron Hamilton | Banner ID:B00869530");
 Console.WriteLine("");
@@ -64,7 +64,13 @@ static void Exercise2()
 
 static void Exercise3()
 {
-    //TODO: Add Exercise here
+    Console.WriteLine("Create a console application that countdowns from 10 to 1 in real-time in steps of 1 second.");
+    Console.WriteLine();
+    for (Int32 i = 10 ; i >= 0; i--)
+    {
+        Console.WriteLine($"{i}");
+        Thread.Sleep(1000);
+    }
     AnyKeyQuit();
 }
 
