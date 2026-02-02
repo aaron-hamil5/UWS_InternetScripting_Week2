@@ -76,7 +76,30 @@ static void Exercise3()
 
 static void Exercise4()
 {
-    //TODO: Add Exercise here
+    Console.WriteLine("Create a console application that prompts the end user to enter a simple random sum. Keep prompting the end user for an answer until the correct answer is given.");
+    Console.WriteLine();
+
+    Random rdm = new Random();
+    Int32 val1 = rdm.Next(0,25);
+    Int32 val2 = rdm.Next(0,25);
+
+    Int32 answer = val1 + val2;
+
+    Int32 response = 0;
+
+    while (response != answer)
+    {
+        Console.Write($"What is {val1} + {val2}: ");
+        response = Int32.Parse(Console.ReadLine());
+        if (response != answer)
+        {
+            Console.WriteLine("Oh no, let's try again. . .");
+        } else
+        {
+            Console.WriteLine("Well done! You got it!");
+            break;
+        }
+    }
     AnyKeyQuit();
 }
 
