@@ -1,10 +1,14 @@
 ﻿// See https://aka.ms/new-console-template for more information
+using System.Data;
+using System.Diagnostics.CodeAnalysis;
+
 Console.WriteLine("--WEEK 2 EXERCISES--");
 Console.WriteLine("Please seelct from the following options to view the exercise outcome:");
-Console.WriteLine("1: Temperature Conversion");  //TODO: Add Exercise name here
-Console.WriteLine("2: NAME_HERE");  //TODO: Add Exercise name here
+Console.WriteLine("1: Temperature Conversion");
+Console.WriteLine("2: Draw Rectangle");
 Console.WriteLine("3: NAME_HERE");  //TODO: Add Exercise name here
-Console.WriteLine("4: Quit");
+Console.WriteLine("4: NAME_HERE");  //TODO: Add Exercise name here
+Console.WriteLine("5: Quit");
 Console.WriteLine("Created by: Aaron Hamilton | Banner ID:B00869530");
 Console.WriteLine("");
 Console.Write("Select an option: ");
@@ -21,6 +25,9 @@ if (choice == "1")
     Exercise3();
 }else if (choice == "4")
 {
+    Exercise4();
+}else if (choice == "5")
+{
     AnyKeyQuit();
 }
 
@@ -28,7 +35,6 @@ static void Exercise1()
 {
     Console.WriteLine("Create a console application that let's the end user enter a temperature in degrees Centigrade. Display the corresponding in degrees Fahrenheit.");
     Console.WriteLine("");
-    //TODO: Add Exercise here
     Console.Write("Enter a temperature in Centigrade: ");
     Double tempC = Double.Parse(Console.ReadLine());
     Double tempF = 1.8 * tempC + 32;
@@ -38,11 +44,31 @@ static void Exercise1()
 
 static void Exercise2()
 {
-    //TODO: Add Exercise here
+    Console.WriteLine("Create a console application that lets the end-user draw a simple rectangle using the star (*) character. Prompt the end user to specify the number of rows and columns to use.");
+    Console.WriteLine("");
+
+    Console.Write("Numbers of Rows: ");
+    Int32 row = Int32.Parse(Console.ReadLine());
+    Console.Write("Numbers of Columns: ");
+    Int32 columns = Int32.Parse(Console.ReadLine());;
+    for (Int32 i = 1; i <= columns; i++)
+    {
+        for (Int32 x = 1; x <= row; x++)
+        {
+            Console.Write("*");
+        }
+        Console.WriteLine();
+    }
     AnyKeyQuit();
 }
 
 static void Exercise3()
+{
+    //TODO: Add Exercise here
+    AnyKeyQuit();
+}
+
+static void Exercise4()
 {
     //TODO: Add Exercise here
     AnyKeyQuit();
